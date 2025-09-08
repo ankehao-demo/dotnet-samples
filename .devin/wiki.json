@@ -1,0 +1,8 @@
+{
+    "repo_notes": [
+      {
+        "content": "This repository contains several .NET samples. Organize the documentation structure by project. There are 5 projects in total: Async and Await Sample, Cyrillic to Latin Transliteration, MEF Simple Calculator, Orleans VB Hello World, Windows Forms Sudoku Game.",
+        "author": "Anke Hao"
+      }
+    ]
+  }
