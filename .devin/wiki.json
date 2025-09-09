@@ -49,27 +49,27 @@
       {
         "title": "Async and Await Sample",
         "purpose": "Documents the sample that demonstrates the use of async and await in .NET.",
-        "parent": "Overview"
+        "parent": "Sample Projects"
       },
       {
         "title": "Cyrillic to Latin Transliteration",
         "purpose": "Documents the sample that demonstrates the use of Cyrillic to Latin transliteration in .NET.",
-        "parent": "Overview"
+        "parent": "Sample Projects"
       },
       {
         "title": "MEF Simple Calculator",
         "purpose": "Documents the sample that demonstrates the use of MEF in .NET.",
-        "parent": "Overview"
+        "parent": "Sample Projects"
       },
       {
         "title": "Orleans VB Hello World",
         "purpose": "Documents the sample that demonstrates the use of Orleans in .NET.",
-        "parent": "Overview"
+        "parent": "Sample Projects"
       },
       {
         "title": "Windows Forms Sudoku Game",
         "purpose": "Documents the sample that demonstrates the use of Windows Forms in .NET.",
-        "parent": "Overview"
+        "parent": "Sample Projects"
       }
     ]
   }
