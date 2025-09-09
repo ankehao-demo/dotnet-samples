@@ -4,5 +4,72 @@
         "content": "This repository contains several .NET samples. Organize the documentation structure by project. There are 5 projects in total: Async and Await Sample, Cyrillic to Latin Transliteration, MEF Simple Calculator, Orleans VB Hello World, Windows Forms Sudoku Game.",
         "author": "Anke Hao"
       }
+    ],
+    "pages": [
+      {
+        "title": "Overview",
+        "purpose": "Documents the repository best practices",
+        "parent": null
+      },
+      {
+        "title": "Automation and Maintenance Systems",
+        "purpose": "Documents the automation and maintenance systems",
+        "parent": null
+      },
+      {
+        "title": "Version and Dependency Management",
+        "purpose": "Documents the version and dependency management",
+        "parent": "Automation and Maintenance Systems"
+      },
+      {
+        "title": "Documentation Integration System",
+        "purpose": "Documents the documentation integration system",
+        "parent": "Automation and Maintenance Systems"
+      },
+      {
+        "title": "Build and Release System",
+        "purpose": "Documents the build and release system",
+        "parent": "Automation and Maintenance Systems"
+      },
+      {
+        "title": "Development Environment Management",
+        "purpose": "Documents the development environment management",
+        "parent": "Automation and Maintenance Systems"
+      },
+      {
+        "title": "Quality Assurance and Build Validation",
+        "purpose": "Documents the quality assurance and build validation process",
+        "parent": "Automation and Maintenance Systems"
+      },
+      {
+        "title": "Sample Projects",
+        "purpose": "Documents the 5 .NET projects: Async and Await Sample, Cyrillic to Latin Transliteration, MEF Simple Calculator, Orleans VB Hello World, Windows Forms Sudoku Game.",
+        "parent": null
+      },
+      {
+        "title": "Async and Await Sample",
+        "purpose": "Documents the sample that demonstrates the use of async and await in .NET.",
+        "parent": "Overview"
+      },
+      {
+        "title": "Cyrillic to Latin Transliteration",
+        "purpose": "Documents the sample that demonstrates the use of Cyrillic to Latin transliteration in .NET.",
+        "parent": "Overview"
+      },
+      {
+        "title": "MEF Simple Calculator",
+        "purpose": "Documents the sample that demonstrates the use of MEF in .NET.",
+        "parent": "Overview"
+      },
+      {
+        "title": "Orleans VB Hello World",
+        "purpose": "Documents the sample that demonstrates the use of Orleans in .NET.",
+        "parent": "Overview"
+      },
+      {
+        "title": "Windows Forms Sudoku Game",
+        "purpose": "Documents the sample that demonstrates the use of Windows Forms in .NET.",
+        "parent": "Overview"
+      }
     ]
   }
