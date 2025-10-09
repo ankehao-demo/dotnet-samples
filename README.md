@@ -2,7 +2,7 @@
 
 ![Markdownlint](https://github.com/dotnet/samples/workflows/Markdownlint/badge.svg) [![Snippets 5000](https://github.com/dotnet/samples/actions/workflows/build-validation.yml/badge.svg)](https://github.com/dotnet/samples/actions/workflows/build-validation.yml) [![target supported version](https://github.com/dotnet/samples/actions/workflows/version-sweep.yml/badge.svg)](https://github.com/dotnet/samples/actions/workflows/version-sweep.yml)
 
-This repo contains all the sample code that is part of any topic under
+This repository contains all the sample code that is part of any topic under
 the .NET documentation. There are several different projects that
 are organized in sub-folders. These sub-folders are organized similarly
 to the organization of the docs for .NET. Some of the articles will have more than one sample associated with them.
