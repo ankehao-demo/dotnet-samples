@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleCalculator2", "SimpleCalculator2.csproj", "{8DE13013-9D1B-4572-B5F2-AFEE49FC2ADB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MefCalculator", "MefCalculator\MefCalculator.csproj", "{BE6F7A3A-FC15-472A-9AF5-BEA00172B724}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExtendedOperations", "ExtendedOperations\ExtendedOperations.csproj", "{B37C4302-4E4A-4A1F-8EF5-75AD65D22B74}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8DE13013-9D1B-4572-B5F2-AFEE49FC2ADB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DE13013-9D1B-4572-B5F2-AFEE49FC2ADB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DE13013-9D1B-4572-B5F2-AFEE49FC2ADB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DE13013-9D1B-4572-B5F2-AFEE49FC2ADB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE6F7A3A-FC15-472A-9AF5-BEA00172B724}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE6F7A3A-FC15-472A-9AF5-BEA00172B724}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE6F7A3A-FC15-472A-9AF5-BEA00172B724}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE6F7A3A-FC15-472A-9AF5-BEA00172B724}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B37C4302-4E4A-4A1F-8EF5-75AD65D22B74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B37C4302-4E4A-4A1F-8EF5-75AD65D22B74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B37C4302-4E4A-4A1F-8EF5-75AD65D22B74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B37C4302-4E4A-4A1F-8EF5-75AD65D22B74}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
