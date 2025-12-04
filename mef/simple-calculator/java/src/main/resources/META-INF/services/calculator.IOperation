@@ -1,0 +1,3 @@
+calculator.AddOperation
+calculator.SubtractOperation
+calculator.ModuloOperation
